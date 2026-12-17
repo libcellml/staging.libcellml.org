@@ -1,0 +1,1 @@
+import{B as e}from"./runtime-core.esm-bundler-D7Ei9ZDn.js";var t={name:`Transition`,render(){return e(`hr`,{class:[`docutils`]})}};export{t as default};
